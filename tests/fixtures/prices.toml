@@ -1,0 +1,15 @@
+# Inert sample price table (data only, never executed). Prices are USD per month.
+[aws_instance]
+default = 70
+"t3.micro" = 7.59
+"t3.large" = 60.74
+
+[aws_nat_gateway]
+fixed = true
+default = 32.85
+
+[aws_ebs_volume]
+per_unit = 0.08
+
+[aws_security_group]
+default = 0

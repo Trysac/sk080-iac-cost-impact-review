@@ -1,0 +1,1 @@
+{"_note":"inert sample, never executed","resource_changes":[{"address":"aws_instance.old","type":"aws_instance","change":{"actions":["delete"],"before":{"instance_type":"t3.micro"},"after":null}}]}
