@@ -1,6 +1,8 @@
 ---
 name: iac-cost-impact-review
 description: "Estimate the monthly cost impact of a Terraform plan JSON (terraform show -json) using a local price table: added, changed, removed resources and costly items. Offline. Use when a Terraform plan changes resources and its monthly cost impact is needed."
+metadata:
+  version: "1.0.0"
 ---
 
 # IaC cost impact review (lite)
@@ -12,6 +14,14 @@ description: "Estimate the monthly cost impact of a Terraform plan JSON (terrafo
 - Instance or disk sizes change in an infrastructure pull request.
 
 Use it only on the user's own infrastructure code.
+
+## When NOT to use
+
+- Delete and replace risks in the plan: use terraform-plan-review.
+- Exact invoice figures: estimates come from a local price table that you keep current.
+- Reducing current spend on existing resources: use finops-savings-plan.
+- Raw HCL without a plan: run `terraform show -json` first.
+- Bicep or CloudFormation changes: the input is a Terraform plan JSON.
 
 ## Agent flow
 
